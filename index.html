@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List</title>
+  <!-- External CSS -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <header>
+    <h1> TO-DO LIST</h1>
+    <p>A to-do list is a written record of tasks, goals, or activities that need to be completed, serving as a tool to organize, prioritize, and track progress to boost productivity and provide mental clarity</p>
+  </header>
+
+  <div class="container">
+    <h2>To-Do List</h2>
+    <input type="text" id="taskInput" placeholder="ENTER YOUR TASK">
+    <button class="add-btn" onclick="addTask()">Add</button>
+    <ul id="taskList"></ul>
+    <button class="clear-btn" onclick="clearAll()">Clear All</button>
+  </div>
+
+  <!-- External JS -->
+  <script src="index.js"></script>
+</body>
+</html>
